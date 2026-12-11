@@ -1,0 +1,12 @@
+
+{
+  "name": "site-mara-santiago",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "astro build"
+  },
+  "dependencies": {
+    "astro": "^5.0.0"
+  }
+}
