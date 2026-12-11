@@ -1,0 +1,115 @@
+
+---
+const title = "Mara Santiago | Desenvolvimento Humano";
+---
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mara Santiago. Mentora em Desenvolvimento Humano e palestrante. Inteligência emocional, liderança e transformação." />
+  <title>{title}</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #39332e;
+      background: #fffaf5;
+    }
+    header {
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: white;
+    }
+    .logo { color: #d97832; font-size: 23px; font-weight: bold; }
+    nav a {
+      margin-left: 22px;
+      color: #55483e;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .hero {
+      min-height: 570px;
+      padding: 100px 10%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: #f8e8d9;
+    }
+    .hero p {
+      color: #bd6c32;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      font-size: 13px;
+    }
+    h1 { font-size: clamp(38px, 6vw, 66px); max-width: 750px; line-height: 1.12; }
+    .hero h2 { font-weight: normal; font-size: 20px; }
+    .button {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 16px 28px;
+      background: #d97832;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      width: fit-content;
+    }
+    section { padding: 75px 10%; }
+    section h2 { color: #bd6c32; font-size: 32px; }
+    footer {
+      padding: 30px;
+      text-align: center;
+      background: #39332e;
+      color: white;
+    }
+    @media(max-width:700px) {
+      nav { display: none; }
+      .hero { min-height: 500px; padding: 70px 8%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">MARA SANTIAGO</div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#trabalho">Meu trabalho</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero" id="inicio">
+      <p>Inteligência Emocional e Desenvolvimento Humano</p>
+      <h1>Transformando vidas com propósito.</h1>
+      <h2>Desenvolver pessoas é transformar histórias, relações e resultados.</h2>
+      <a class="button" href="#trabalho">Conheça meu trabalho</a>
+    </div>
+
+    <section id="sobre">
+      <h2>Olá, sou Mara Santiago.</h2>
+      <p>Mentora em Desenvolvimento Humano, palestrante e facilitadora de treinamentos.</p>
+      <p>Meu propósito é contribuir para o desenvolvimento de pessoas mais conscientes, emocionalmente inteligentes e preparadas para transformar suas vidas e seus ambientes de trabalho.</p>
+    </section>
+
+    <section id="trabalho">
+      <h2>Desenvolvimento que transforma.</h2>
+      <p>Palestras, mentorias e treinamentos em inteligência emocional, liderança, comportamento humano e desenvolvimento pessoal e profissional.</p>
+    </section>
+
+    <section id="contato">
+      <h2>Vamos conversar?</h2>
+      <p>Será um prazer conhecer seu projeto e construir novas possibilidades.</p>
+    </section>
+  </main>
+
+  <footer>
+    Mara Santiago | Transformando vidas com propósito.
+  </footer>
+</body>
+</html>
