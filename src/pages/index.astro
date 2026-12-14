@@ -8,108 +8,258 @@ const title = "Mara Santiago | Desenvolvimento Humano";
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Mara Santiago. Mentora em Desenvolvimento Humano e palestrante. Inteligência emocional, liderança e transformação." />
+  <meta name="description" content="Mara Santiago. Mentora em Desenvolvimento Humano, palestrante e facilitadora de treinamentos. Inteligência emocional e desenvolvimento humano." />
   <title>{title}</title>
   <style>
-    * { box-sizing: border-box; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
-      margin: 0;
       font-family: Arial, sans-serif;
-      color: #39332e;
-      background: #fffaf5;
+      color: #493b34;
+      background: #fffaf6;
+      line-height: 1.7;
     }
     header {
-      padding: 25px 8%;
+      padding: 22px 7%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: white;
+      background: #fff;
+      flex-wrap: wrap;
+      gap: 15px;
     }
-    .logo { color: #d97832; font-size: 23px; font-weight: bold; }
+    .logo { color: #c66b35; font-size: 25px; font-weight: bold; }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
     nav a {
-      margin-left: 22px;
-      color: #55483e;
+      color: #493b34;
       text-decoration: none;
       font-size: 14px;
     }
+    nav a:hover { color: #c66b35; }
     .hero {
-      min-height: 570px;
-      padding: 100px 10%;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      background: #f8e8d9;
+      padding: 90px 8%;
+      background: linear-gradient(120deg, #f9e5d6, #fff7ef);
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      align-items: center;
+      gap: 50px;
     }
-    .hero p {
-      color: #bd6c32;
-      letter-spacing: 3px;
+    .eyebrow {
+      color: #b76534;
       text-transform: uppercase;
-      font-size: 13px;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
     }
-    h1 { font-size: clamp(38px, 6vw, 66px); max-width: 750px; line-height: 1.12; }
-    .hero h2 { font-weight: normal; font-size: 20px; }
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(38px, 5vw, 62px);
+      line-height: 1.15;
+      margin: 18px 0;
+      color: #553b2e;
+    }
+    h1 span { color: #c66b35; }
+    .hero p { max-width: 580px; font-size: 18px; }
     .button {
       display: inline-block;
-      margin-top: 25px;
-      padding: 16px 28px;
-      background: #d97832;
+      margin-top: 28px;
+      padding: 14px 27px;
+      background: #c66b35;
       color: white;
       text-decoration: none;
-      border-radius: 4px;
-      width: fit-content;
+      border-radius: 30px;
+      font-weight: bold;
     }
-    section { padding: 75px 10%; }
-    section h2 { color: #bd6c32; font-size: 32px; }
-    footer {
-      padding: 30px;
+    .photo {
+      min-height: 350px;
+      border-radius: 180px 180px 25px 25px;
+      background: #efd0b8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #87502f;
       text-align: center;
-      background: #39332e;
-      color: white;
+      padding: 30px;
+      font-family: Georgia, serif;
+      font-size: 22px;
     }
-    @media(max-width:700px) {
-      nav { display: none; }
-      .hero { min-height: 500px; padding: 70px 8%; }
+    section { padding: 75px 9%; }
+    .center { text-align: center; }
+    h2 {
+      font-family: Georgia, serif;
+      color: #654431;
+      font-size: clamp(30px, 4vw, 42px);
+      margin-bottom: 20px;
+    }
+    .intro { max-width: 780px; margin: auto; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 38px;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      border: 1px solid #f1dfd1;
+    }
+    .card h3 { color: #b76534; margin-bottom: 12px; }
+    .highlight {
+      background: #f5e4d8;
+      text-align: center;
+    }
+    .highlight p { max-width: 750px; margin: auto; font-size: 18px; }
+    .books { background: #fff; }
+    .book {
+      background: #f9eee6;
+      border-radius: 16px;
+      padding: 28px;
+      text-align: center;
+    }
+    .book h3 { color: #a85e32; font-family: Georgia, serif; }
+    .contact {
+      background: #684734;
+      color: white;
+      text-align: center;
+    }
+    .contact h2 { color: white; }
+    .contact a { color: #ffe0c6; }
+    footer {
+      background: #49372d;
+      color: #f8e9dc;
+      text-align: center;
+      padding: 25px;
+      font-size: 13px;
+    }
+    @media(max-width: 750px) {
+      header { justify-content: center; }
+      nav { justify-content: center; gap: 12px; }
+      .hero { grid-template-columns: 1fr; padding: 60px 7%; }
+      .photo { min-height: 260px; }
+      .cards { grid-template-columns: 1fr; }
+      section { padding: 55px 7%; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="logo">MARA SANTIAGO</div>
-    <nav>
-      <a href="#inicio">Início</a>
-      <a href="#sobre">Sobre</a>
-      <a href="#trabalho">Meu trabalho</a>
-      <a href="#contato">Contato</a>
-    </nav>
-  </header>
 
-  <main>
-    <div class="hero" id="inicio">
-      <p>Inteligência Emocional e Desenvolvimento Humano</p>
-      <h1>Transformando vidas com propósito.</h1>
-      <h2>Desenvolver pessoas é transformar histórias, relações e resultados.</h2>
-      <a class="button" href="#trabalho">Conheça meu trabalho</a>
+<header>
+  <div class="logo">Mara Santiago</div>
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#palestras">Palestras</a>
+    <a href="#mentorias">Mentorias</a>
+    <a href="#livros">Livros</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div>
+      <div class="eyebrow">Desenvolvimento Humano</div>
+      <h1>Transformando pessoas e empresas <span>com propósito.</span></h1>
+      <p>
+        Inteligência emocional, autoconhecimento e desenvolvimento humano
+        para transformar histórias, fortalecer pessoas e despertar
+        possibilidades.
+      </p>
+      <a class="button" href="#contato">Vamos conversar?</a>
     </div>
+    <div class="photo">
+      Sua foto profissional será colocada aqui.
+    </div>
+  </section>
 
-    <section id="sobre">
-      <h2>Olá, sou Mara Santiago.</h2>
-      <p>Mentora em Desenvolvimento Humano, palestrante e facilitadora de treinamentos.</p>
-      <p>Meu propósito é contribuir para o desenvolvimento de pessoas mais conscientes, emocionalmente inteligentes e preparadas para transformar suas vidas e seus ambientes de trabalho.</p>
-    </section>
+  <section id="sobre" class="center">
+    <div class="intro">
+      <div class="eyebrow">Prazer, sou Mara</div>
+      <h2>Desenvolver pessoas é transformar possibilidades.</h2>
+      <p>
+        Sou mentora em Desenvolvimento Humano, palestrante,
+        escritora e facilitadora de treinamentos.
+        Meu trabalho integra conhecimentos da Neurociência,
+        Psicologia Positiva e desenvolvimento humano para
+        promover inteligência emocional, bem-estar e crescimento.
+      </p>
+      <p>
+        Acredito que quando uma pessoa compreende suas emoções,
+        reconhece seu potencial e encontra propósito, ela pode
+        construir novas possibilidades para sua vida e seu trabalho.
+      </p>
+    </div>
+  </section>
 
-    <section id="trabalho">
-      <h2>Desenvolvimento que transforma.</h2>
-      <p>Palestras, mentorias e treinamentos em inteligência emocional, liderança, comportamento humano e desenvolvimento pessoal e profissional.</p>
-    </section>
+  <section id="palestras" class="highlight center">
+    <div class="eyebrow">Palestras e experiências</div>
+    <h2>Conhecimento que inspira transformação.</h2>
+    <p>
+      Encontros que despertam reflexões, ampliam perspectivas
+      e ajudam pessoas e equipes a desenvolverem novas atitudes.
+    </p>
+    <div class="cards">
+      <div class="card">
+        <h3>Inteligência Emocional</h3>
+        <p>Compreender emoções, desenvolver equilíbrio e construir relações mais saudáveis.</p>
+      </div>
+      <div class="card">
+        <h3>Liderança e Pessoas</h3>
+        <p>Desenvolvimento de líderes, comunicação e fortalecimento de equipes.</p>
+      </div>
+      <div class="card">
+        <h3>Propósito e Bem-estar</h3>
+        <p>Autoconhecimento, propósito e qualidade de vida no trabalho e na vida.</p>
+      </div>
+    </div>
+  </section>
 
-    <section id="contato">
-      <h2>Vamos conversar?</h2>
-      <p>Será um prazer conhecer seu projeto e construir novas possibilidades.</p>
-    </section>
-  </main>
+  <section id="mentorias" class="center">
+    <div class="eyebrow">Desenvolvimento na prática</div>
+    <h2>Mentorias e treinamentos</h2>
+    <p class="intro">
+      Experiências personalizadas para pessoas e organizações
+      que desejam desenvolver competências emocionais,
+      fortalecer a liderança, melhorar a comunicação
+      e alcançar resultados com mais consciência e propósito.
+    </p>
+    <a class="button" href="#contato">Conheça meu trabalho</a>
+  </section>
 
-  <footer>
-    Mara Santiago | Transformando vidas com propósito.
-  </footer>
+  <section id="livros" class="books center">
+    <div class="eyebrow">Palavras que transformam</div>
+    <h2>Meus livros</h2>
+    <div class="cards">
+      <div class="book">
+        <h3>Mulheres que Suportam o Mundo em suas Costas</h3>
+        <p>Uma reflexão sobre força, sobrecarga e a importância de olhar para si.</p>
+      </div>
+      <div class="book">
+        <h3>Encantar-se Consigo Mesma</h3>
+        <p>Um convite ao autoconhecimento, à valorização pessoal e à reconexão consigo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="contact">
+    <div class="eyebrow">Vamos construir algo juntos?</div>
+    <h2>Leve essa transformação para sua empresa ou evento.</h2>
+    <p>Entre em contato para conhecer palestras, mentorias e treinamentos.</p>
+    <a class="button" href="mailto:mararsantiago@hotmail.com">
+      Enviar e-mail
+    </a>
+    <p style="margin-top:20px;">
+      mararsantiago@hotmail.com
+    </p>
+  </section>
+</main>
+
+<footer>
+  Mara Santiago | Mentora em Desenvolvimento Humano | Palestrante
+  <br />
+  Transformando vidas com propósito.
+</footer>
+
 </body>
 </html>
